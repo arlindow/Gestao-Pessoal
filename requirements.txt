@@ -1,0 +1,7 @@
+# Gestão Financeira Pessoal — dependências
+# Python 3.8+
+# Tkinter vem embutido no Python
+# sqlite3 vem embutido no Python
+# Apenas PyInstaller é necessário para gerar o executável
+
+pyinstaller>=5.0
